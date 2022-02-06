@@ -1,0 +1,9 @@
+# What's next?
+
+With `cleo` you can create these types of output;
+
+- styled
+- progress bar
+- table
+
+Take a look [cleo documentation](https://cleo.readthedocs.io/en/latest/) for more.
